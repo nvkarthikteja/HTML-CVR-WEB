@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CVR Website</title>
+</head>
+
+<body>
+
+<table border="1" width="100%" height="800">
+
+    <tr height="150">
+        <td width="14%" align="center">
+            <img src="cvr.png" width="100" height="100">
+        </td>
+
+        <td colspan="2" align="center">
+            <h1><font size="6">CVR College of Engineering</font></h1>
+            <p>Vastunagar, Mangalpalli Village, Telangana</p>
+            <p>501510</p>
+        </td>
+    </tr>
+
+    <tr>
+
+        <td width="14%" valign="top">
+            <h2 align="center">Departments</h2>
+            <ul>
+                <li><font size="3">CSE</font></li>
+                <li><font size="3">ECE</font></li>
+                <li><font size="3">EEE</font></li>
+                <li><font size="3">Mechanical</font></li>
+                <li><font size="3">Civil</font></li>
+            </ul>
+        </td>
+
+        <td colspan="2" valign="top" align="center">
+
+            <table border="1" width="100%" align="center">
+                <tr>
+                    <td align="center">
+                        <font size="5"><a href="#">Home</a></font>
+                    </td>
+
+                    <td align="center">
+                        <font size="5"><a href="login.html">Login</a></font>
+                    </td>
+
+                    <td align="center">
+                        <font size="5"><a href="registration.html">Registration</a></font>
+                    </td>
+
+                    <td align="center">
+                        <font size="5"><a href="catalogue.html">Catalogue</a></font>
+                    </td>
+
+                    <td align="center">
+                        <font size="5"><a href="#">Cart</a></font>
+                    </td>
+                </tr>
+            </table>
+
+            <br><br>
+
+            <h2>Welcome to CVR College of Engineering</h2>
+
+            <p>
+                This website is designed for students to access academic services,
+                registration, login system, catalogue browsing, and cart functionality.
+            </p>
+
+            <img src="cvr.png" width="200" height="200">
+
+            <br><br>
+
+            <p>
+                CVR College of Engineering is committed to excellence in education,
+                innovation, and research.
+            </p>
+
+        </td>
+
+    </tr>
+
+</table>
+
+</body>
+</html>
